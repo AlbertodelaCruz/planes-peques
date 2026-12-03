@@ -1,0 +1,43 @@
+name: Publicar en Telegram
+
+on:
+  push:
+    branches: [main]
+    paths: ["data/ediciones/*.json"]
+  workflow_dispatch:
+    inputs:
+      edicion:
+        description: "Ruta de la edición (p. ej. data/ediciones/2026-12-04.json)"
+        required: true
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validar datos
+        run: python scripts/validar.py
+      - name: Esperar a que la web se actualice
+        run: sleep 60
+      - name: Publicar ediciones nuevas
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          MANUAL: ${{ github.event.inputs.edicion }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ -n "$MANUAL" ]; then
+            FICHEROS="$MANUAL"
+          else
+            FICHEROS=$(git diff --name-only --diff-filter=A "$BEFORE" "$GITHUB_SHA" -- 'data/ediciones/*.json')
+          fi
+          if [ -z "$FICHEROS" ]; then echo "Nada nuevo que publicar"; exit 0; fi
+          for f in $FICHEROS; do
+            echo "Publicando $f"
+            python scripts/publicar_telegram.py "$f"
+          done

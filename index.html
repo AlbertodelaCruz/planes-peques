@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planes peques Torrejón</title>
+<meta name="description" content="Planes para peques de unos 8 años en Torrejón de Ardoz, el Corredor del Henares y Madrid">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎈</text></svg>">
+<style>
+  :root {
+    --bg: #fbf8f3; --card: #fff; --text: #22201c; --muted: #6b665d; --line: #e8e2d8;
+    --accent: #e4572e; --accent-soft: #fde8e1; --ok: #2f7d4f; --warn: #a15c00; --warn-soft: #fff1dc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #1a1917; --card: #24221f; --text: #eeeae3; --muted: #a39d92; --line: #38352f;
+      --accent: #ff7a52; --accent-soft: #3b2620; --ok: #6cc28f; --warn: #f0b060; --warn-soft: #3a2c18; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); }
+  header { padding: 28px 20px 8px; max-width: 920px; margin: 0 auto; }
+  h1 { margin: 0; font-size: 1.7rem; }
+  header p { margin: 4px 0 0; color: var(--muted); }
+  main { max-width: 920px; margin: 0 auto; padding: 0 20px 60px; }
+  .filtros { position: sticky; top: 0; z-index: 2; background: var(--bg); padding: 12px 0; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 8px; }
+  .grupo { display: flex; gap: 4px; flex-wrap: wrap; }
+  .chip { border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 999px; padding: 5px 12px; font: inherit; font-size: .9rem; cursor: pointer; }
+  .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .sep { width: 1px; background: var(--line); margin: 0 4px; }
+  .contador { color: var(--muted); font-size: .9rem; margin: 14px 0 6px; }
+  h2.dia { font-size: 1rem; text-transform: capitalize; margin: 26px 0 10px; color: var(--muted); font-weight: 600; }
+  .ev { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; margin-bottom: 12px; scroll-margin-top: 90px; }
+  .ev:target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+  .ev h3 { margin: 0 0 4px; font-size: 1.15rem; }
+  .ev h3 a { color: inherit; text-decoration: none; }
+  .meta { display: flex; flex-wrap: wrap; gap: 4px 14px; color: var(--muted); font-size: .92rem; }
+  .ev p { margin: 10px 0 0; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .tag { font-size: .8rem; padding: 2px 9px; border-radius: 999px; background: var(--accent-soft); }
+  .tag.gratis { background: transparent; border: 1px solid var(--ok); color: var(--ok); }
+  .aviso { margin-top: 10px; background: var(--warn-soft); color: var(--warn); padding: 8px 12px; border-radius: 10px; font-size: .92rem; }
+  .enlaces { margin-top: 12px; display: flex; gap: 16px; flex-wrap: wrap; font-size: .92rem; }
+  .enlaces a { color: var(--accent); }
+  .vacio { text-align: center; color: var(--muted); padding: 40px 0; }
+  footer { text-align: center; color: var(--muted); font-size: .82rem; padding: 20px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🎈 Planes peques Torrejón</h1>
+  <p>Planes para peques de unos 8 años en Torrejón, el Corredor del Henares y Madrid. Confirma siempre en la web oficial antes de ir.</p>
+</header>
+<main>
+  <div class="filtros" id="filtros"></div>
+  <div class="contador" id="contador"></div>
+  <div id="lista"></div>
+</main>
+<footer>Recopilado automáticamente cada semana · <span id="actualizado"></span></footer>
+
+<script>
+const DIAS = ["domingo","lunes","martes","miércoles","jueves","viernes","sábado"];
+const MESES = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
+const CAT = {deporte:"⚽ Deporte",teatro:"🎭 Teatro",musica:"🎵 Música",ciencia:"🔬 Ciencia",taller:"✂️ Taller",navidad:"🎄 Navidad",naturaleza:"🌳 Naturaleza",cine:"🎬 Cine",museo:"🏛️ Museo",feria:"🎡 Feria",lectura:"📚 Lectura",magia:"🪄 Magia"};
+const ZONA = {torrejon:"Torrejón",corredor:"Corredor",madrid:"Madrid"};
+
+const filtros = {
+  cuando: {label:"Cuándo", opciones:{finde:"Finde y festivos", semana:"Entre semana"}, valor:new Set()},
+  zona:   {label:"Dónde", opciones:ZONA, valor:new Set()},
+  extra:  {label:"", opciones:{gratis:"Gratis", interior:"Bajo techo"}, valor:new Set()},
+  cat:    {label:"", opciones:CAT, valor:new Set()},
+};
+
+const p = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y, m-1, d); };
+const iso = f => `${f.getFullYear()}-${String(f.getMonth()+1).padStart(2,"0")}-${String(f.getDate()).padStart(2,"0")}`;
+const corta = f => `${DIAS[f.getDay()].slice(0,3)} ${f.getDate()} ${MESES[f.getMonth()].slice(0,3)}`;
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+let EVENTOS = [], FESTIVOS = new Set(), HOY = p(iso(new Date()));
+
+function diasEvento(ev) {
+  if (ev.dias?.length) return ev.dias.map(p);
+  const out = [];
+  for (let f = p(ev.inicio); f <= p(ev.fin) && out.length < 120; f.setDate(f.getDate()+1)) out.push(new Date(f));
+  return out;
+}
+const esFinde = f => f.getDay() === 0 || f.getDay() === 6 || FESTIVOS.has(iso(f));
+
+function textoFechas(ev) {
+  if (ev.dias?.length) {
+    const ds = ev.dias.map(p);
+    return ds.length <= 4 ? ds.map(corta).join(", ") : `${ds.length} fechas, del ${corta(ds[0])} al ${corta(ds.at(-1))}`;
+  }
+  return ev.inicio === ev.fin ? corta(p(ev.inicio)) : `del ${corta(p(ev.inicio))} al ${corta(p(ev.fin))}`;
+}
+
+function pasa(ev) {
+  const proximos = diasEvento(ev).filter(f => f >= HOY);
+  if (!proximos.length) return false;
+  const c = filtros.cuando.valor;
+  if (c.size && !proximos.some(f => (c.has("finde") && esFinde(f)) || (c.has("semana") && !esFinde(f)))) return false;
+  if (filtros.zona.valor.size && !filtros.zona.valor.has(ev.zona)) return false;
+  if (filtros.extra.valor.has("gratis") && !ev.gratis) return false;
+  if (filtros.extra.valor.has("interior") && ev.interior !== true) return false;
+  if (filtros.cat.valor.size && !ev.categorias.some(x => filtros.cat.valor.has(x))) return false;
+  return true;
+}
+
+function tarjeta(ev) {
+  const ins = ev.inscripcion || {};
+  const maps = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(ev.lugar + ", " + ev.municipio)}`;
+  return `<article class="ev" id="${esc(ev.id)}">
+    <h3><a href="#${esc(ev.id)}">${esc(ev.titulo)}</a></h3>
+    <div class="meta"><span>📅 ${esc(textoFechas(ev))}</span><span>🕒 ${esc(ev.horario)}</span>
+      <span>📍 ${esc(ev.lugar)}, ${esc(ev.municipio)}</span><span>💶 ${esc(ev.precio)}</span>
+      ${ev.edad ? `<span>👧 ${esc(ev.edad)}</span>` : ""}</div>
+    <p>${esc(ev.descripcion)}</p>
+    ${ins.necesaria ? `<div class="aviso">⚠️ Requiere inscripción${ins.abre ? ` · abre el ${esc(corta(p(ins.abre)))}` : ""}${ins.nota ? ` · ${esc(ins.nota)}` : ""}</div>` : ""}
+    <div class="tags">${ev.gratis ? `<span class="tag gratis">Gratis</span>` : ""}
+      ${ev.categorias.map(c => `<span class="tag">${esc(CAT[c] || c)}</span>`).join("")}
+      <span class="tag">${esc(ZONA[ev.zona])}</span>
+      ${ev.interior === true ? `<span class="tag">Bajo techo</span>` : ev.interior === false ? `<span class="tag">Al aire libre</span>` : ""}</div>
+    <div class="enlaces"><a href="${esc(ev.url)}" target="_blank" rel="noopener">Web oficial ↗</a>
+      ${ins.url ? `<a href="${esc(ins.url)}" target="_blank" rel="noopener">Inscripción ↗</a>` : ""}
+      <a href="${maps}" target="_blank" rel="noopener">Cómo llegar ↗</a></div>
+  </article>`;
+}
+
+function pintar() {
+  const lista = EVENTOS.filter(pasa);
+  // Agrupar por el primer día próximo
+  const grupos = new Map();
+  for (const ev of lista) {
+    const primero = diasEvento(ev).find(f => f >= HOY);
+    const clave = primero < HOY ? iso(HOY) : iso(primero);
+    if (!grupos.has(clave)) grupos.set(clave, []);
+    grupos.get(clave).push(ev);
+  }
+  const claves = [...grupos.keys()].sort();
+  document.getElementById("contador").textContent = `${lista.length} plan${lista.length === 1 ? "" : "es"}`;
+  document.getElementById("lista").innerHTML = lista.length ? claves.map(k => {
+    const f = p(k);
+    const titulo = k === iso(HOY) ? "Hoy y en curso" : `${DIAS[f.getDay()]} ${f.getDate()} de ${MESES[f.getMonth()]}${FESTIVOS.has(k) ? " (festivo)" : ""}`;
+    return `<h2 class="dia">${titulo}</h2>` + grupos.get(k).map(tarjeta).join("");
+  }).join("") : `<div class="vacio">No hay planes con esos filtros 🙈</div>`;
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}
+
+function pintarFiltros() {
+  const cont = document.getElementById("filtros");
+  cont.innerHTML = Object.entries(filtros).map(([k, f], i) =>
+    (i ? `<span class="sep"></span>` : "") + `<div class="grupo">` +
+    Object.entries(f.opciones).map(([v, l]) =>
+      `<button class="chip" data-f="${k}" data-v="${v}" aria-pressed="${f.valor.has(v)}">${l}</button>`).join("") + `</div>`
+  ).join("");
+  cont.onclick = e => {
+    const b = e.target.closest(".chip"); if (!b) return;
+    const s = filtros[b.dataset.f].valor;
+    s.has(b.dataset.v) ? s.delete(b.dataset.v) : s.add(b.dataset.v);
+    b.setAttribute("aria-pressed", s.has(b.dataset.v));
+    history.replaceState(null, "", location.pathname);
+    pintar();
+  };
+}
+
+Promise.all([fetch("data/events.json", {cache:"no-cache"}).then(r => r.json()),
+             fetch("data/config.json", {cache:"no-cache"}).then(r => r.json())])
+  .then(([evs, cfg]) => {
+    FESTIVOS = new Set(cfg.festivos || []);
+    EVENTOS = evs.sort((a, b) => a.inicio.localeCompare(b.inicio));
+    const ult = evs.map(e => e.anadido).sort().at(-1);
+    if (ult) document.getElementById("actualizado").textContent = `Última actualización: ${corta(p(ult))}`;
+    pintarFiltros(); pintar();
+  })
+  .catch(() => document.getElementById("lista").innerHTML = `<div class="vacio">No se pudieron cargar los planes.</div>`);
+</script>
+</body>
+</html>
