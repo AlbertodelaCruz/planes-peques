@@ -40,6 +40,8 @@ def texto_fechas(ev):
     ini, fin = d(ev["inicio"]), d(ev["fin"])
     if ini == fin:
         return fecha_corta(ini)
+    if ini <= date.today():
+        return f"hasta el {fecha_corta(fin)}"
     return f"del {fecha_corta(ini)} al {fecha_corta(fin)}"
 
 

@@ -1,1 +1,375 @@
-[]
+[
+  {
+    "id": "magicas-navidades-torrejon-2026",
+    "titulo": "Mágicas Navidades de Torrejón",
+    "resumen": "El gran parque navideño: Ice Festival, videomapping, noria de 42 m, pista de hielo y Papá Noel.",
+    "descripcion": "Parque temático navideño en el Recinto Ferial con la Puerta Mágica (videomapping gigante), el Ice Festival 'Titanes del Mar', Linternas de Asia, Laberinto Mitológico, pista de hielo, 18 atracciones y el Vuelo de Santa. Algunas experiencias (Ice Festival, Viaje de Noel, pista, atracciones) se pagan aparte. El miércoles 9 de diciembre está CERRADO; el jueves 10 es día de la familia (5 €).",
+    "categorias": [
+      "navidad",
+      "feria"
+    ],
+    "inicio": "2026-11-14",
+    "fin": "2027-01-10",
+    "horario": "Desde las 16:00 hasta las 23:00 o 00:00 según el día",
+    "lugar": "Recinto Ferial",
+    "municipio": "Torrejón de Ardoz",
+    "zona": "torrejon",
+    "precio": "7–10 € según día (5 € los días de la familia); empadronados gratis con invitación",
+    "gratis": false,
+    "interior": false,
+    "edad": "Todas las edades (menores de 2 años gratis)",
+    "inscripcion": {
+      "necesaria": true,
+      "nota": "entrada por día en la web del parque; vecinos piden invitación los viernes"
+    },
+    "url": "https://fiestasdetorrejon.es/magicas-navidades-2026-torrejon/",
+    "anadido": "2026-12-03"
+  },
+  {
+    "id": "scrooge-teatro-rodero-2026-12-06",
+    "titulo": "Scrooge y los fantasmas",
+    "resumen": "Teatro familiar: el cuento de Navidad de Dickens, versión de Khea Ziater.",
+    "descripcion": "Adaptación para toda la familia de 'Cuento de Navidad' de Charles Dickens, con el avaro Scrooge y los tres fantasmas. Una buena primera toma de contacto con un clásico.",
+    "categorias": [
+      "teatro",
+      "navidad"
+    ],
+    "inicio": "2026-12-06",
+    "fin": "2026-12-06",
+    "horario": "19:00",
+    "lugar": "Teatro Municipal José María Rodero (c/ Londres, 3)",
+    "municipio": "Torrejón de Ardoz",
+    "zona": "torrejon",
+    "precio": "Desde 5 €",
+    "gratis": false,
+    "interior": true,
+    "edad": "A partir de 5 años",
+    "inscripcion": {
+      "necesaria": true,
+      "nota": "entradas en taquilla o en giglon.com"
+    },
+    "url": "https://www.diariodetorrejon.es/torrejon-de-ardoz-combina-magicas-navidades-y-cultura-en-la-agenda-del-30-de-noviembre-al-6-de-diciembre/",
+    "anadido": "2026-12-03"
+  },
+  {
+    "id": "plaza-guachis-torrejon-2026",
+    "titulo": "Plaza de los Guachis: show y videomapping",
+    "resumen": "Espectáculo de los Guachis y videomapping gratis en la Plaza Mayor, con feria infantil.",
+    "descripcion": "La Plaza Mayor se convierte en la Plaza de los Guachis, con espectáculo de las mascotas navideñas de Torrejón, videomapping sobre las fachadas, feria con atracciones infantiles y photocall. La Casa de los Guachis requiere invitación (se pide los viernes).",
+    "categorias": [
+      "navidad",
+      "feria"
+    ],
+    "inicio": "2026-12-04",
+    "fin": "2027-01-05",
+    "horario": "Show a las 18:00, 19:00 y 20:00 (también 12:00 y 13:00 en festivos); videomapping a las 18:30, 19:30 y 20:30",
+    "lugar": "Plaza Mayor",
+    "municipio": "Torrejón de Ardoz",
+    "zona": "torrejon",
+    "precio": "Gratis",
+    "gratis": true,
+    "interior": false,
+    "url": "https://www.cronicadelhenares.com/2026/11/navidad-torrejon-2026-guia-plaza-guachis-magicas-navidades.html",
+    "anadido": "2026-12-03"
+  },
+  {
+    "id": "belenes-casa-cultura-torrejon-2026",
+    "titulo": "Gran Exposición de Belenes Tradicionales",
+    "resumen": "Belenes artesanos en la Casa de la Cultura: buen plan corto para combinar con la Plaza Mayor.",
+    "descripcion": "Exposición de belenes tradicionales con escenas muy detalladas, ideal para jugar a buscar figuras escondidas. Cerrado el 24, 25 y 31 de diciembre y el 1 de enero; el 5 de enero, solo por la mañana.",
+    "categorias": [
+      "navidad",
+      "museo"
+    ],
+    "inicio": "2026-12-04",
+    "fin": "2027-01-05",
+    "horario": "11:00–14:00 y 18:00–21:00",
+    "lugar": "Sala Municipal de la Casa de la Cultura (c/ Londres, 5)",
+    "municipio": "Torrejón de Ardoz",
+    "zona": "torrejon",
+    "precio": "Consultar",
+    "gratis": false,
+    "interior": true,
+    "url": "https://www.cronicadelhenares.com/2026/11/navidad-torrejon-2026-guia-plaza-guachis-magicas-navidades.html",
+    "anadido": "2026-12-03"
+  },
+  {
+    "id": "taller-cine-caixaforum-2026-12",
+    "titulo": "Taller «De la imaginación a la pantalla»",
+    "resumen": "Taller de cine fantástico de 3 horas en CaixaForum, pensado justo para su edad.",
+    "descripcion": "Taller para crear una pequeña pieza de cine fantástico: idea, personajes y trucos para llevarla a la pantalla. Recomendado a partir de 8 años, así que encaja de lleno. Dura unas 3 horas.",
+    "categorias": [
+      "cine",
+      "taller"
+    ],
+    "inicio": "2026-12-05",
+    "fin": "2026-12-08",
+    "horario": "10:00 (unas 3 horas)",
+    "lugar": "CaixaForum Madrid (paseo del Prado, 36)",
+    "municipio": "Madrid",
+    "zona": "madrid",
+    "precio": "Consultar en la web",
+    "gratis": false,
+    "interior": true,
+    "edad": "A partir de 8 años",
+    "inscripcion": {
+      "necesaria": true,
+      "url": "https://caixaforum.org/es/madrid/p/de-la-imaginacion-a-la-pantalla-madrid",
+      "nota": "plazas limitadas"
+    },
+    "url": "https://caixaforum.org/es/madrid/p/de-la-imaginacion-a-la-pantalla-madrid",
+    "anadido": "2026-12-03"
+  },
+  {
+    "id": "minerales-escuela-minas-2026-12-06",
+    "titulo": "Mercadillo de minerales, fósiles y gemas",
+    "resumen": "Fósiles, cristales y minerales en la Escuela de Minas. Gratis y muy chulo para curiosos.",
+    "descripcion": "Mercadillo de minerales, fósiles y gemas en la Escuela Técnica Superior de Ingenieros de Minas. No es una actividad infantil como tal, pero a los peques curiosos les suele encantar ver (y comprar) piedras y fósiles de verdad.",
+    "categorias": [
+      "ciencia"
+    ],
+    "inicio": "2026-12-06",
+    "fin": "2026-12-06",
+    "horario": "10:00–14:00",
+    "lugar": "ETSI de Minas (c/ Ríos Rosas, 21)",
+    "municipio": "Madrid",
+    "zona": "madrid",
+    "precio": "Entrada gratis",
+    "gratis": true,
+    "interior": true,
+    "url": "https://www.madrid24horas.com/madrid/30-planes-disfrutar-puente-diciembre-madrid-navidad-teatro-exposiciones-espectaculos/20261202085213108848.html",
+    "anadido": "2026-12-03"
+  },
+  {
+    "id": "artesanos-navidenos-galileo-2026-12-05",
+    "titulo": "Escuela de pequeños artesanos navideños",
+    "resumen": "Taller gratuito de manualidades navideñas en el Centro Cultural Galileo (Chamberí).",
+    "descripcion": "Taller de manualidades navideñas para hacer en familia, de 3 a 10 años con un adulto acompañante. Hay 60 plazas, así que conviene llegar con tiempo.",
+    "categorias": [
+      "taller",
+      "navidad"
+    ],
+    "inicio": "2026-12-05",
+    "fin": "2026-12-05",
+    "horario": "11:30–13:30",
+    "lugar": "Centro Cultural Galileo (Chamberí)",
+    "municipio": "Madrid",
+    "zona": "madrid",
+    "precio": "Gratis",
+    "gratis": true,
+    "interior": true,
+    "edad": "3 a 10 años, con adulto",
+    "inscripcion": {
+      "necesaria": true,
+      "nota": "60 plazas"
+    },
+    "url": "https://www.hoymadrid.app/planes/escuela-de-pequenos-artesanos-navidenos-centro-cultural-galileo-chamberi-madrid/",
+    "anadido": "2026-12-03"
+  },
+  {
+    "id": "yincana-reciclaje-retiro-2026-12-06",
+    "titulo": "Yincana «Reciclaje» en el Retiro",
+    "resumen": "Yincana ambiental gratuita en el aula La Cabaña del Retiro.",
+    "descripcion": "Yincana por equipos sobre reciclaje organizada por el aula ambiental La Cabaña del Retiro. Plan de mañana al aire libre que se puede completar con un paseo por el parque.",
+    "categorias": [
+      "naturaleza"
+    ],
+    "inicio": "2026-12-06",
+    "fin": "2026-12-06",
+    "horario": "Consultar",
+    "lugar": "Aula ambiental La Cabaña del Retiro",
+    "municipio": "Madrid",
+    "zona": "madrid",
+    "precio": "Gratis",
+    "gratis": true,
+    "interior": false,
+    "url": "https://www.hoymadrid.app/planes-con-ninos-este-puente-de-la-constitucion-en-madrid-gratis/",
+    "anadido": "2026-12-03"
+  },
+  {
+    "id": "circo-raluy-price-2026",
+    "titulo": "Circo Raluy Legacy en el Price",
+    "resumen": "Circo clásico familiar en el Teatro Circo Price durante toda la Navidad.",
+    "descripcion": "El histórico Circo Raluy trae su espectáculo Legacy al Teatro Circo Price: acróbatas, payasos y números de circo clásico para toda la familia.",
+    "categorias": [
+      "teatro"
+    ],
+    "inicio": "2026-11-20",
+    "fin": "2027-01-06",
+    "horario": "Consultar funciones",
+    "lugar": "Teatro Circo Price (ronda de Atocha, 35)",
+    "municipio": "Madrid",
+    "zona": "madrid",
+    "precio": "Consultar",
+    "gratis": false,
+    "interior": true,
+    "inscripcion": {
+      "necesaria": true,
+      "url": "https://www.teatrocircoprice.es",
+      "nota": "entradas en la web"
+    },
+    "url": "https://www.teatrocircoprice.es",
+    "anadido": "2026-12-03"
+  },
+  {
+    "id": "flipar-jorge-blass-2026",
+    "titulo": "Flipar, la magia de Jorge Blass",
+    "resumen": "Espectáculo de magia de Jorge Blass para público infantil y adulto en el Pavón.",
+    "descripcion": "El mago Jorge Blass presenta 'Flipar' en el Gran Teatro Pavón, un espectáculo de magia pensado para disfrutar en familia.",
+    "categorias": [
+      "magia",
+      "teatro"
+    ],
+    "inicio": "2026-12-02",
+    "fin": "2027-01-17",
+    "horario": "Consultar funciones",
+    "lugar": "Gran Teatro Pavón (c/ Embajadores, 9)",
+    "municipio": "Madrid",
+    "zona": "madrid",
+    "precio": "Consultar",
+    "gratis": false,
+    "interior": true,
+    "inscripcion": {
+      "necesaria": true,
+      "nota": "entradas online"
+    },
+    "url": "https://www.madrid24horas.com/madrid/30-planes-disfrutar-puente-diciembre-madrid-navidad-teatro-exposiciones-espectaculos/20261202085213108848.html",
+    "anadido": "2026-12-03"
+  },
+  {
+    "id": "pista-hielo-matadero-2026",
+    "titulo": "Pista de hielo de Matadero",
+    "resumen": "Patinaje sobre hielo en la plaza de Legazpi, junto a Matadero Madrid.",
+    "descripcion": "Pista de hielo navideña en la plaza de Legazpi, junto a Matadero Madrid. Un plan deportivo para el puente; se puede combinar con las actividades familiares de Matadero.",
+    "categorias": [
+      "deporte",
+      "navidad"
+    ],
+    "inicio": "2026-12-04",
+    "fin": "2026-12-08",
+    "horario": "Consultar",
+    "lugar": "Plaza de Legazpi (Matadero Madrid)",
+    "municipio": "Madrid",
+    "zona": "madrid",
+    "precio": "Consultar",
+    "gratis": false,
+    "interior": false,
+    "url": "https://www.eldiariodemadrid.es/planes-por-madrid/que-hacer-madrid-puente-diciembre-2026-mercadillos-luces-planes-culturales/20261130175352148415.html",
+    "anadido": "2026-12-03"
+  },
+  {
+    "id": "pista-hielo-coslada-2026",
+    "titulo": "Pista de hielo gratuita de Coslada",
+    "resumen": "Patinaje gratis en la Plaza Mayor de Coslada, dentro de su programa de Navidad.",
+    "descripcion": "Coslada estrena una pista de hielo gratuita en la Plaza Mayor dentro de un programa de más de 70 actividades navideñas: Casa de Papá Noel, carteros reales, mercados y más. Plan deportivo y gratis a un paso de Torrejón.",
+    "categorias": [
+      "deporte",
+      "navidad"
+    ],
+    "inicio": "2026-11-27",
+    "fin": "2027-01-10",
+    "horario": "Consultar horario en el programa municipal",
+    "lugar": "Plaza Mayor",
+    "municipio": "Coslada",
+    "zona": "corredor",
+    "precio": "Gratis",
+    "gratis": true,
+    "interior": false,
+    "url": "https://cosladaweb.es/2026/11/navidad-coslada-2026-programa-pista-hielo-plaza-mayor/",
+    "anadido": "2026-12-03"
+  },
+  {
+    "id": "navidad-san-fernando-plaza-2026",
+    "titulo": "Feria infantil y pista de hielo en San Fernando",
+    "resumen": "Feria infantil y pista de hielo en la Plaza de España; el miércoles 9 es Día del Niño/a.",
+    "descripcion": "San Fernando de Henares monta en la Plaza de España una feria infantil con pista de hielo y otras actividades. Los Días del Niño/a (9, 16 y 23 de diciembre y 7 de enero, de 17:00 a 20:00) son la mejor ocasión para ir.",
+    "categorias": [
+      "navidad",
+      "feria",
+      "deporte"
+    ],
+    "inicio": "2026-12-04",
+    "fin": "2027-01-10",
+    "horario": "Días del Niño/a de 17:00 a 20:00",
+    "lugar": "Plaza de España",
+    "municipio": "San Fernando de Henares",
+    "zona": "corredor",
+    "precio": "Consultar",
+    "gratis": false,
+    "interior": false,
+    "url": "https://www.ayto-sanfernando.com/san-fernando-de-henares-se-prepara-para-vivir-una-navidad-llena-de-ilusion-con-cerca-de-un-centenar-de-actividades-con-espacio-todos-los-publicos/",
+    "anadido": "2026-12-03"
+  },
+  {
+    "id": "navidad-santos-ninos-alcala-2026",
+    "titulo": "«Luces de Navidad» y «Una Navidad Rock» en Alcalá",
+    "resumen": "Espectáculos familiares gratuitos en la Plaza de los Santos Niños de Alcalá.",
+    "descripcion": "Dentro de la programación navideña de Alcalá de Henares, la Plaza de los Santos Niños acoge los espectáculos familiares 'Luces de Navidad' y 'Una Navidad Rock'. Consulta el horario de cada día en el programa municipal.",
+    "categorias": [
+      "musica",
+      "navidad"
+    ],
+    "inicio": "2026-12-07",
+    "fin": "2026-12-08",
+    "horario": "Consultar",
+    "lugar": "Plaza de los Santos Niños",
+    "municipio": "Alcalá de Henares",
+    "zona": "corredor",
+    "precio": "Gratis",
+    "gratis": true,
+    "interior": false,
+    "url": "https://elresurgirdemadrid.com/navidad-en-alcala-de-henares-2026/",
+    "anadido": "2026-12-03"
+  },
+  {
+    "id": "cross-alcala-huerta-obispo-2026-12-13",
+    "titulo": "VIII Cross Nacional de Alcalá: carreras infantiles",
+    "resumen": "Carreras infantiles gratis en la Huerta del Obispo. ¡Inscripción hasta el 8 de diciembre!",
+    "descripcion": "El VIII Cross Nacional Aniversario de Alcalá Patrimonio Mundial tiene carreras para todas las categorías infantiles, desde los 300 m (sub-8, no competitiva) hasta los 1.900 m (sub-14). La inscripción es gratuita para menores no federados a través de Timinglap.",
+    "categorias": [
+      "deporte"
+    ],
+    "inicio": "2026-12-13",
+    "fin": "2026-12-13",
+    "horario": "Por la mañana (según categoría)",
+    "lugar": "Huerta del Obispo",
+    "municipio": "Alcalá de Henares",
+    "zona": "corredor",
+    "precio": "Gratis para menores",
+    "gratis": true,
+    "interior": false,
+    "edad": "Categorías sub-8 a sub-16",
+    "inscripcion": {
+      "necesaria": true,
+      "abre": "2026-11-20",
+      "nota": "hasta el 8 de diciembre en Timinglap"
+    },
+    "url": "https://www.cronicadelhenares.com/2026/11/viii-cross-nacional-alcala-patrimonio-mundial-huerta-obispo-2026.html",
+    "anadido": "2026-12-03"
+  },
+  {
+    "id": "cross-navidad-san-fernando-2026-12-13",
+    "titulo": "XLVII Cross de Navidad de San Fernando",
+    "resumen": "Carreras infantiles gratis con medalla para todos. Inscripción el mismo día.",
+    "descripcion": "Clásico cross navideño en la pista Germán Tejada con carreras para todas las edades y medalla para todos los niños. No hace falta inscribirse antes: se hace en la pista desde las 9:30 hasta 15 minutos antes de cada carrera.",
+    "categorias": [
+      "deporte",
+      "navidad"
+    ],
+    "inicio": "2026-12-13",
+    "fin": "2026-12-13",
+    "horario": "Desde las 9:30",
+    "lugar": "Pista Germán Tejada",
+    "municipio": "San Fernando de Henares",
+    "zona": "corredor",
+    "precio": "Gratis",
+    "gratis": true,
+    "interior": false,
+    "inscripcion": {
+      "necesaria": true,
+      "nota": "el mismo día en la pista"
+    },
+    "url": "https://www.cronicadelhenares.com/2026/11/cross-navidad-san-fernando-henares-2026-inscripcion.html",
+    "anadido": "2026-12-03"
+  }
+]
