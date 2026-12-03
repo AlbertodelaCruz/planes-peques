@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Planes peques Torrejón</title>
-<meta name="description" content="Planes para peques de unos 8 años en Torrejón de Ardoz, el Corredor del Henares y Madrid">
+<meta name="description" content="Planes para peques nacidos en 2018 en Torrejón de Ardoz, el Corredor del Henares y Madrid">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎈</text></svg>">
 <style>
   :root {
@@ -47,7 +47,7 @@
 <body>
 <header>
   <h1>🎈 Planes peques Torrejón</h1>
-  <p>Planes para peques de unos 8 años en Torrejón, el Corredor del Henares y Madrid. Confirma siempre en la web oficial antes de ir.</p>
+  <p>Planes para peques nacidos en 2018 (<span id="edad"></span>) en Torrejón, el Corredor del Henares y Madrid. Confirma siempre en la web oficial antes de ir.</p>
 </header>
 <main>
   <div class="filtros" id="filtros"></div>
@@ -74,6 +74,7 @@ const iso = f => `${f.getFullYear()}-${String(f.getMonth()+1).padStart(2,"0")}-$
 const corta = f => `${DIAS[f.getDay()].slice(0,3)} ${f.getDate()} ${MESES[f.getMonth()].slice(0,3)}`;
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
+document.getElementById("edad").textContent = `ahora con ${new Date().getFullYear() - 2018 - 1}–${new Date().getFullYear() - 2018} años`;
 let EVENTOS = [], FESTIVOS = new Set(), HOY = p(iso(new Date()));
 
 function diasEvento(ev) {

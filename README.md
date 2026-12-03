@@ -1,6 +1,6 @@
 # 🎈 Planes peques Torrejón
 
-Planes semanales para peques de unos 8 años en Torrejón de Ardoz, el Corredor del Henares y Madrid.
+Planes semanales para peques nacidos en 2018 en Torrejón de Ardoz, el Corredor del Henares y Madrid.
 
 - **Web**: https://albertodelacruz.github.io/planes-peques/
 - **Telegram**: canal privado (pide el enlace de invitación)

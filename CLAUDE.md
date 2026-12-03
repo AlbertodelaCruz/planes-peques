@@ -1,6 +1,7 @@
 # Planes peques Torrejón
 
-Recopilación semanal de planes para peques de **unos 8 años** (público familiar, 6–10 años)
+Recopilación semanal de planes para peques **nacidos en 2018** (calcula su edad en la fecha del plan:
+8 años en 2026, 9 en 2027…; vale cualquier plan apto para esa edad ±2 años)
 en Torrejón de Ardoz y alrededores. Se publica en una web (GitHub Pages, este repo) y en un
 canal privado de Telegram (lo publica una GitHub Action al hacer push de una edición nueva).
 
@@ -21,7 +22,8 @@ Hoy es el día de ejecución. **Ventana** = desde el viernes siguiente (o de hoy
      Planetario, Museo del Prado/Thyssen/Reina Sofía (actividades familiares), Teatros del Canal, Comunidad de Madrid
    - Webs de planes con niños en Madrid, y clubes/federaciones deportivas (jornadas de puertas abiertas, carreras infantiles, partidos asequibles)
 4. Criterios:
-   - Apto para ~8 años. Descarta actividades solo para 0–5 años o solo adolescentes/adultos.
+   - Apto para peques nacidos en 2018 (su edad en la fecha del plan). Descarta lo pensado solo para edades
+     claramente menores (bebés, infantil) o solo para adolescentes/adultos.
    - **Verifica cada plan en su página oficial o de venta**: fechas del año correcto, horario, precio y lugar.
      Si no puedes confirmar fechas y lugar, **no lo incluyas**. Nunca inventes datos.
    - Variedad: intenta incluir algún plan de deporte, alguno gratis y alguno bajo techo.
@@ -42,7 +44,7 @@ Hoy es el día de ejecución. **Ventana** = desde el viernes siguiente (o de hoy
   "id": "slug-corto-aaaa-mm-dd",
   "titulo": "Nombre del plan",
   "resumen": "Una frase (máx. ~120 caracteres) para Telegram",
-  "descripcion": "2–4 frases: qué es, por qué le puede gustar a un peque de 8 años, detalles prácticos",
+  "descripcion": "2–4 frases: qué es, por qué les puede gustar a peques nacidos en 2018, detalles prácticos",
   "categorias": ["deporte"],
   "inicio": "2026-12-05",
   "fin": "2026-12-05",
