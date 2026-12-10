@@ -371,5 +371,281 @@
     },
     "url": "https://www.cronicadelhenares.com/2026/11/cross-navidad-san-fernando-henares-2026-inscripcion.html",
     "anadido": "2026-12-03"
+  },
+  {
+    "id": "mercado-tres-culturas-coslada-2026",
+    "titulo": "Mercado Tres Culturas de Navidad en Coslada",
+    "resumen": "Mercado navideño gratis con zona infantil, cuentacuentos, teatro de calle y teatro-circo.",
+    "descripcion": "Mercado de ambiente medieval con artesanía, música itinerante, teatro de calle, zona infantil y espectáculos de teatro-circo; el domingo cierra con «La Leyenda de las Tres Lunas». Entrada libre; algunos talleres y cuentacuentos piden inscripción previa. Se combina bien con la pista de hielo de la Plaza Mayor.",
+    "categorias": [
+      "navidad",
+      "feria"
+    ],
+    "inicio": "2026-12-11",
+    "fin": "2026-12-13",
+    "horario": "Vie desde las 17:00; sáb y dom 11:00–21:30",
+    "lugar": "Plaza del Centro Cultural Margarita Nelken (metro La Rambla)",
+    "municipio": "Coslada",
+    "zona": "corredor",
+    "precio": "Gratis",
+    "gratis": true,
+    "interior": false,
+    "inscripcion": {
+      "necesaria": false,
+      "nota": "algunos talleres y cuentacuentos con inscripción previa"
+    },
+    "url": "https://coslada.es/cultura-y-fiestas/wp-content/uploads/sites/7/2025/01/COSLADA-NAVIDAD-2026-2610PP004.v6.pdf",
+    "anadido": "2026-12-10"
+  },
+  {
+    "id": "yo-canto-mary-poppins-caixaforum-2026-12",
+    "titulo": "«Yo canto en familia: Mary Poppins»",
+    "resumen": "Taller para cantar en familia las canciones de Mary Poppins con música en directo. 4 €.",
+    "descripcion": "Taller participativo de una hora en el que Clara Luna, como Mary Poppins, y un trío de piano, contrabajo y percusión invitan a cantar las canciones de la película. Pensado a partir de 6 años, perfecto para peques que disfrutan cantando. El adulto también necesita entrada; aforo limitado.",
+    "categorias": [
+      "musica",
+      "taller"
+    ],
+    "inicio": "2026-12-12",
+    "fin": "2026-12-13",
+    "horario": "Sáb 17:30 y dom 12:00",
+    "lugar": "CaixaForum Madrid (paseo del Prado, 36)",
+    "municipio": "Madrid",
+    "zona": "madrid",
+    "precio": "4 € por persona",
+    "gratis": false,
+    "interior": true,
+    "edad": "A partir de 6 años",
+    "inscripcion": {
+      "necesaria": true,
+      "url": "https://caixaforum.org/es/madrid/p/yo-canto-en-familia-mary-poppins-madrid",
+      "nota": "aforo limitado, compra anticipada"
+    },
+    "url": "https://caixaforum.org/es/madrid/p/yo-canto-en-familia-mary-poppins-madrid",
+    "anadido": "2026-12-10"
+  },
+  {
+    "id": "villancicos-plaza-mayor-torrejon-2026-12-12",
+    "titulo": "Muestra de Villancicos en la Plaza Mayor",
+    "resumen": "Coros y rondallas cantan villancicos gratis en el escenario de la Plaza Mayor.",
+    "descripcion": "Dentro de la programación navideña, el Escenario de los Ángeles de la Plaza Mayor acoge la Muestra de Villancicos: el sábado, Coro Adventista (19:40) y Amigos de la Zarzuela (20:40); el domingo, Rondalla Orión (19:40). Gratis y fácil de combinar con un paseo por la plaza iluminada.",
+    "categorias": [
+      "musica",
+      "navidad"
+    ],
+    "inicio": "2026-12-12",
+    "fin": "2026-12-13",
+    "horario": "Sáb 19:40 y 20:40; dom 19:40",
+    "lugar": "Escenario de los Ángeles, Plaza Mayor",
+    "municipio": "Torrejón de Ardoz",
+    "zona": "torrejon",
+    "precio": "Gratis",
+    "gratis": true,
+    "interior": false,
+    "url": "https://www.diariodetorrejon.es/programacion-de-navidad-2026-2027-de-torrejon-de-ardoz-todos-los-actos-fechas-y-horarios/",
+    "anadido": "2026-12-10"
+  },
+  {
+    "id": "trofeo-jose-cano-canillejas-2026-12-13",
+    "titulo": "XLVI Trofeo José Cano: carreras de menores en Canillejas",
+    "resumen": "Carreras infantiles por categorías (benjamín 2,5 km, 10:00). ¡Inscripción solo hasta el viernes 11!",
+    "descripcion": "Clásica carrera popular de barrio con pruebas para todas las categorías de menores; los benjamines (8-9 años) salen a las 10:00 y recorren unos 2,5 km. Inscripción infantil de 4 € en Rockthesport o en el Centro Deportivo Alcalá 525. Un buen estreno en una carrera de verdad.",
+    "categorias": [
+      "deporte"
+    ],
+    "inicio": "2026-12-13",
+    "fin": "2026-12-13",
+    "horario": "Benjamín 10:00 (10 km absoluto a las 11:00)",
+    "lugar": "San Blas-Canillejas (zona c/ Versalles)",
+    "municipio": "Madrid",
+    "zona": "madrid",
+    "precio": "4 € inscripción infantil",
+    "gratis": false,
+    "interior": false,
+    "edad": "Categorías chupetín a cadete (benjamín: 8-9 años)",
+    "inscripcion": {
+      "necesaria": true,
+      "url": "https://web.rockthesport.com/en/event/xlvi-trofeo-jose-cano",
+      "nota": "cierra el viernes 11 de diciembre a las 23:59"
+    },
+    "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Cultura-ocio-y-deporte/Deporte/Carrera-Canillejas-Trofeo-Jose-Cano-2026/?vgnextfmt=default&vgnextoid=9887a8b0464e1a10VgnVCM100000891ecb1aRCRD&vgnextchannel=c7a8efff228fe410VgnVCM2000000c205a0aRCRD",
+    "anadido": "2026-12-10"
+  },
+  {
+    "id": "marimorena-zambombada-madrid-2026-12-13",
+    "titulo": "La Marimorena: zambombada por el centro de Madrid",
+    "resumen": "Pasacalles gratis con zambombas, panderetas y villancicos de la plaza de la Villa a Oriente.",
+    "descripcion": "Unos 200 intérpretes de rondas y cuadrillas recorren el centro con zambombas, panderetas y villancicos populares. Sale a las 12:30 de la plaza de la Villa y sigue por Mayor, Santiago y Ramales hasta la plaza de Oriente. Gratis, sin inscripción y muy navideño para ir caminando con los peques.",
+    "categorias": [
+      "musica",
+      "navidad"
+    ],
+    "inicio": "2026-12-13",
+    "fin": "2026-12-13",
+    "horario": "12:30 (salida)",
+    "lugar": "Plaza de la Villa → Plaza de Oriente",
+    "municipio": "Madrid",
+    "zona": "madrid",
+    "precio": "Gratis",
+    "gratis": true,
+    "interior": false,
+    "url": "https://www.navidadmadrid.com/evento/marimorena-2026-asociacion-cultural-arrabel-y-otros-zambombada-de-madrid",
+    "anadido": "2026-12-10"
+  },
+  {
+    "id": "ciclocross-coslada-2026-12-13",
+    "titulo": "Campeonato de Madrid de Ciclocross en Coslada",
+    "resumen": "Unos 350 ciclistas entre barro y obstáculos: gratis para ver de cerca.",
+    "descripcion": "El XXII Gran Premio de Ciclocross de Coslada es este año Campeonato de Madrid, con unos 350 corredores en un circuito de barro, rampas y obstáculos. Los peques lo disfrutan mucho porque los ciclistas pasan una y otra vez y a veces cargan con la bici. Acceso libre; llevad ropa de abrigo.",
+    "categorias": [
+      "deporte"
+    ],
+    "inicio": "2026-12-13",
+    "fin": "2026-12-13",
+    "horario": "9:00–14:00",
+    "lugar": "Parque Lineal Virgen de la Cabeza / Pinar Norte",
+    "municipio": "Coslada",
+    "zona": "corredor",
+    "precio": "Gratis",
+    "gratis": true,
+    "interior": false,
+    "url": "https://www.diariodecoslada.es/coslada-acoge-este-domingo-el-campeonato-de-madrid-de-ciclocross-con-cerca-de-350-participantes/",
+    "anadido": "2026-12-10"
+  },
+  {
+    "id": "te-suena-simon-boccanegra-real-retiro-2026-12-13",
+    "titulo": "«¿Te suena… Simon Boccanegra?» (El Real Junior)",
+    "resumen": "La ópera de Verdi contada en familia con cuentos, canciones y miniconciertos.",
+    "descripcion": "Fernando Palacios acerca la ópera de Verdi a las familias con cuentos, canciones, miniconciertos e instrumentos insólitos, junto a Menil Swing y Raúl Márquez. Dura alrededor de 1 h 10 min y es una forma muy amena de descubrir la ópera.",
+    "categorias": [
+      "musica",
+      "teatro"
+    ],
+    "inicio": "2026-12-13",
+    "fin": "2026-12-13",
+    "horario": "11:00 y 13:00",
+    "lugar": "Real Teatro de Retiro, Sala Pacífico (pl. Daoíz y Velarde, 4)",
+    "municipio": "Madrid",
+    "zona": "madrid",
+    "precio": "Desde 15 €",
+    "gratis": false,
+    "interior": true,
+    "edad": "Todos los públicos",
+    "url": "https://www.teatroreal.es/en/show/have-you-ever-heard-simon-boccanegra-g-verdi",
+    "anadido": "2026-12-10"
+  },
+  {
+    "id": "animario-estonia-cineteca-2026-12-13",
+    "titulo": "Animario en familia: clásicos de animación de Estonia",
+    "resumen": "Sesión de cortos clásicos de animación estonia para peques en Cineteca Madrid.",
+    "descripcion": "Dentro del festival de animación Animario, una selección de cortos clásicos de animación estonia pensada para público infantil (58 minutos). Plan de cine bajo techo en Matadero.",
+    "categorias": [
+      "cine"
+    ],
+    "inicio": "2026-12-13",
+    "fin": "2026-12-13",
+    "horario": "12:00",
+    "lugar": "Cineteca Madrid (Matadero, pl. de Legazpi, 8)",
+    "municipio": "Madrid",
+    "zona": "madrid",
+    "precio": "Desde 4 €",
+    "gratis": false,
+    "interior": true,
+    "url": "https://www.cinetecamadrid.com/ciclo/animario-en-familia-2026",
+    "anadido": "2026-12-10"
+  },
+  {
+    "id": "taller-grapas-quinta-molinos-2026-12-13",
+    "titulo": "Taller familiar «Grapas»: crea tu fanzine",
+    "resumen": "Taller para plegar, cortar y grapar un fanzine propio. A partir de 5 años, 4 €.",
+    "descripcion": "Taller del ciclo Tinta de los Molinos en el que peques y mayores pliegan, cortan, guillotinan y grapan su propio fanzine para llevárselo a casa (75 minutos). Ideal para peques a los que les guste dibujar y hacer cuadernos. Adultos y menores necesitan entrada.",
+    "categorias": [
+      "taller"
+    ],
+    "inicio": "2026-12-13",
+    "fin": "2026-12-13",
+    "horario": "11:15",
+    "lugar": "Espacio Abierto Quinta de los Molinos (c/ Juan Ignacio Luca de Tena, 20)",
+    "municipio": "Madrid",
+    "zona": "madrid",
+    "precio": "4 € por persona",
+    "gratis": false,
+    "interior": true,
+    "edad": "A partir de 5 años con adulto",
+    "inscripcion": {
+      "necesaria": true,
+      "url": "https://tienda.madrid-destino.com/es/espacio-abierto-quinta-de-los-molinos/grapas-encuadernacion-1/"
+    },
+    "url": "https://www.espacioabiertoqm.es/actividades/grapas-encuadernacion/",
+    "anadido": "2026-12-10"
+  },
+  {
+    "id": "chaikovski-navidad-cervantes-alcala-2026-12-13",
+    "titulo": "«Chaikovski por Navidad» con la Orquesta Ciudad de Alcalá",
+    "resumen": "El Cascanueces, La Bella Durmiente y El Lago de los Cisnes en el Salón Cervantes.",
+    "descripcion": "La Orquesta Ciudad de Alcalá celebra su 30º aniversario con un concierto navideño de Chaikovski: El Cascanueces, La Bella Durmiente y El Lago de los Cisnes. Melodías que los peques reconocen, buena primera vez en un concierto sinfónico. Entradas solo en la taquilla del teatro (91 882 24 97).",
+    "categorias": [
+      "musica",
+      "navidad"
+    ],
+    "inicio": "2026-12-13",
+    "fin": "2026-12-13",
+    "horario": "18:00",
+    "lugar": "Teatro Salón Cervantes (c/ Cervantes, 7)",
+    "municipio": "Alcalá de Henares",
+    "zona": "corredor",
+    "precio": "Consultar en taquilla",
+    "gratis": false,
+    "interior": true,
+    "url": "https://www.ayto-alcaladehenares.es/alcala-ofrece-un-fin-de-semana-en-el-teatro-salon-cervantes-con-diana-navarro-o-la-orquesta-ciudad-de-alcala-entre-otros-espectaculos",
+    "anadido": "2026-12-10"
+  },
+  {
+    "id": "hermanos-aragon-rodero-2026-12-13",
+    "titulo": "Los Hermanos Aragón: «La hora del recreo»",
+    "resumen": "Los nietos de Gaby, Fofó y Miliki traen su comedia musical interactiva al Rodero.",
+    "descripcion": "Espectáculo musical familiar en el que el público canta y participa con las canciones clásicas de los payasos de la tele, con mucho humor. Dura unos 110 minutos. Entradas en la web del teatro, Giglon o la taquilla (descuento con Tarjeta Amigos del Teatro).",
+    "categorias": [
+      "teatro",
+      "musica"
+    ],
+    "inicio": "2026-12-13",
+    "fin": "2026-12-13",
+    "horario": "19:00",
+    "lugar": "Teatro Municipal José María Rodero (c/ Londres, 3)",
+    "municipio": "Torrejón de Ardoz",
+    "zona": "torrejon",
+    "precio": "Desde 7,50 € (consultar tarifas)",
+    "gratis": false,
+    "interior": true,
+    "edad": "Público familiar",
+    "url": "https://ayto-torrejon.es/noticia/nota-de-prensa/el-flamenco-mas-emotivo-el-swing-mas-navideno-de-la-big-band-torrejon-y-la",
+    "anadido": "2026-12-10"
+  },
+  {
+    "id": "cuentacuentos-bibliotecas-torrejon-2026-12-14",
+    "titulo": "Cuentacuentos gratis en las bibliotecas de Torrejón",
+    "resumen": "Cinco sesiones de cuentacuentos gratis entre semana en distintas bibliotecas.",
+    "descripcion": "Ciclo de cuentacuentos para público infantil y familiar: lunes 14 en la Biblioteca La Isla Misteriosa (CC Rafael Alberti), martes 15 en Gabriel Celaya (Las Fronteras) y Federico García Lorca, miércoles 16 en Enrique Tierno Galván (La Caja del Arte) y jueves 17 en Federico García Lorca. Plan tranquilo para después del cole; confirma la hora en cada biblioteca.",
+    "categorias": [
+      "lectura"
+    ],
+    "inicio": "2026-12-14",
+    "fin": "2026-12-17",
+    "dias": [
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17"
+    ],
+    "horario": "Por la tarde (consultar hora en cada biblioteca)",
+    "lugar": "Bibliotecas municipales",
+    "municipio": "Torrejón de Ardoz",
+    "zona": "torrejon",
+    "precio": "Gratis",
+    "gratis": true,
+    "interior": true,
+    "url": "https://www.diariodetorrejon.es/torrejon-programa-cinco-cuentacuentos-gratuitos-en-sus-bibliotecas-del-14-al-17-de-diciembre/",
+    "anadido": "2026-12-10"
   }
 ]
