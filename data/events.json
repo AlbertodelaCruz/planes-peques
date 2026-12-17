@@ -647,5 +647,315 @@
     "interior": true,
     "url": "https://www.diariodetorrejon.es/torrejon-programa-cinco-cuentacuentos-gratuitos-en-sus-bibliotecas-del-14-al-17-de-diciembre/",
     "anadido": "2026-12-10"
+  },
+  {
+    "id": "trash-2-yllana-rodero-2026-12-20",
+    "titulo": "«Trash! 2 (Recycling Games)»: estreno nacional de Yllana y Töthem",
+    "resumen": "Humor, percusión con objetos reciclados y deporte, sin palabras. Estreno nacional en el Rodero.",
+    "descripcion": "Nueva creación de Yllana y Töthem Company, los de «Trash!»: comedia gestual y percusión con objetos reciclados con guiños al deporte y la sostenibilidad. Al ser sin palabras y muy física, engancha a peques de 8 años de principio a fin. Dura unos 90 minutos sin descanso. Entradas en la web del teatro o en taquilla.",
+    "categorias": [
+      "teatro",
+      "musica"
+    ],
+    "inicio": "2026-12-20",
+    "fin": "2026-12-20",
+    "horario": "19:00",
+    "lugar": "Teatro Municipal José María Rodero (c/ Londres, 3)",
+    "municipio": "Torrejón de Ardoz",
+    "zona": "torrejon",
+    "precio": "Consultar en la web del teatro",
+    "gratis": false,
+    "interior": true,
+    "edad": "Todos los públicos",
+    "url": "https://teatro.ayto-torrejon.es/eventos/teatro/trash-2-estreno-nacional",
+    "anadido": "2026-12-17"
+  },
+  {
+    "id": "alcala-de-bricks-el-juncal-2026-12-19",
+    "titulo": "Alcalá de Bricks: exposición y talleres LEGO",
+    "resumen": "Exposición LEGO gratis con talleres de Minecraft y Star Wars. ¡Inscripción a talleres hasta el viernes 18 a las 14:00!",
+    "descripcion": "Dentro de la Navidad del Distrito II, exposición de construcciones LEGO con zona de juego libre (sin reserva) y talleres guiados gratuitos como Minecraft, Star Wars o «Rampa loca». Para peques de 8 años los talleres temáticos son un acierto. Los talleres requieren inscripción en la web municipal, que cierra el viernes 18 a las 14:00.",
+    "categorias": [
+      "taller",
+      "feria"
+    ],
+    "inicio": "2026-12-19",
+    "fin": "2026-12-20",
+    "horario": "Mañana y tarde (talleres del sábado: 10:30, 11:30, 12:30 y 17:30)",
+    "lugar": "Ciudad Deportiva El Juncal (avda. de Madrid, 9)",
+    "municipio": "Alcalá de Henares",
+    "zona": "corredor",
+    "precio": "Gratis",
+    "gratis": true,
+    "interior": true,
+    "inscripcion": {
+      "necesaria": true,
+      "url": "https://inscripciones.ayto-alcaladehenares.es/alcala-de-bricks/",
+      "nota": "Solo para los talleres guiados; plazo hasta el 18 de diciembre a las 14:00"
+    },
+    "url": "https://inscripciones.ayto-alcaladehenares.es/alcala-de-bricks/",
+    "anadido": "2026-12-17"
+  },
+  {
+    "id": "vals-copos-nieve-banda-complutense-2026-12-20",
+    "titulo": "«El vals de los copos de nieve»: concierto familiar de la Banda Sinfónica Complutense",
+    "resumen": "Concierto navideño familiar con villancicos y Shostakóvich en el Salón Cervantes, desde 4,50 €.",
+    "descripcion": "La Banda Sinfónica Complutense ofrece un concierto familiar de Navidad con música navideña, popurrí de villancicos y la Jazz Suite n.º 2 de Shostakóvich. Barato y de duración asequible para peques. Quedaban pocas entradas: mejor comprarlas ya.",
+    "categorias": [
+      "musica",
+      "navidad"
+    ],
+    "inicio": "2026-12-20",
+    "fin": "2026-12-20",
+    "horario": "18:00",
+    "lugar": "Teatro Salón Cervantes (c/ Cervantes, 7)",
+    "municipio": "Alcalá de Henares",
+    "zona": "corredor",
+    "precio": "Desde 4,50 €",
+    "gratis": false,
+    "interior": true,
+    "edad": "Público familiar",
+    "url": "https://www.giglon.com/todos?idEvent=el-vals-de-los-copos-de-nieve---banda-sinfonica-complutense-alcaladehenares",
+    "anadido": "2026-12-17"
+  },
+  {
+    "id": "ni-colorin-ni-colorado-gilitos-2026-12-20",
+    "titulo": "«Ni colorín, ni colorado»: teatro familiar en Gilitos",
+    "resumen": "Caperucita, Rapunzel y compañía reescritos con humor y mirada actual. Solo 3 €.",
+    "descripcion": "La compañía atroteteatro reinventa cuatro cuentos clásicos (Caperucita, Gretel y Hansel, Rapunzel y La patita fea) con una mirada actual sobre igualdad y buen trato. A los 8 años ya conocen los originales y disfrutan los cambios. Entradas en la taquilla del Salón Cervantes o en culturalcala.es (no se venden en Gilitos); no se permite entrar pasados 5 minutos.",
+    "categorias": [
+      "teatro"
+    ],
+    "inicio": "2026-12-20",
+    "fin": "2026-12-20",
+    "horario": "12:00",
+    "lugar": "Centro Sociocultural Gilitos (c/ Padre Llanos, 2)",
+    "municipio": "Alcalá de Henares",
+    "zona": "corredor",
+    "precio": "3 €",
+    "gratis": false,
+    "interior": true,
+    "edad": "Público familiar",
+    "url": "https://culturalcala.es/",
+    "anadido": "2026-12-17"
+  },
+  {
+    "id": "pasacalles-reina-nieve-san-fernando-2026-12-19",
+    "titulo": "Pasacalles «Reina de la nieve» en San Fernando",
+    "resumen": "Gran pasacalles navideño gratis con estética de cuento de invierno en la Plaza de España.",
+    "descripcion": "Uno de los grandes pasacalles de la Navidad de San Fernando, con personajes de cuento invernal. Gratis y al aire libre; se combina con la feria infantil y la pista de hielo de la misma plaza.",
+    "categorias": [
+      "navidad",
+      "teatro"
+    ],
+    "inicio": "2026-12-19",
+    "fin": "2026-12-19",
+    "horario": "18:45",
+    "lugar": "Plaza de España",
+    "municipio": "San Fernando de Henares",
+    "zona": "corredor",
+    "precio": "Gratis",
+    "gratis": true,
+    "interior": false,
+    "url": "https://www.ayto-sanfernando.com/san-fernando-de-henares-se-prepara-para-vivir-una-navidad-llena-de-ilusion-con-cerca-de-un-centenar-de-actividades-con-espacio-todos-los-publicos/",
+    "anadido": "2026-12-17"
+  },
+  {
+    "id": "belen-monumental-museo-ciudad-torrejon-2026",
+    "titulo": "Belén Monumental y «Oficios en tiempos de Jesús» en el Museo de la Ciudad",
+    "resumen": "Belén de 11 m² y 18 escenas de oficios antiguos, gratis y bajo techo. Cerrado el 24.",
+    "descripcion": "La Asociación de Belenistas de Madrid monta un belén monumental de 11 m² junto a una exposición de 18 escenas de oficios de la época. Plan corto y bajo techo dentro de la ruta de belenes de Torrejón, ideal para buscar detalles con los peques. Abre de miércoles a domingo; cerrado 24, 25 y 31 de diciembre y 1 de enero.",
+    "categorias": [
+      "navidad",
+      "museo"
+    ],
+    "inicio": "2026-11-20",
+    "fin": "2027-01-06",
+    "horario": "Mié a dom, 10:00–14:00 y 17:00–20:00",
+    "lugar": "Museo de la Ciudad (avda. de la Constitución, 61)",
+    "municipio": "Torrejón de Ardoz",
+    "zona": "torrejon",
+    "precio": "Gratis",
+    "gratis": true,
+    "interior": true,
+    "url": "https://ayto-torrejon.es/noticia/nota-de-prensa/torrejon-despliega-una-impresionante-ruta-de-belenes-para-descubrir-la",
+    "anadido": "2026-12-17"
+  },
+  {
+    "id": "biciluz-coslada-2026-12-19",
+    "titulo": "BiciLuz: paseo nocturno en bici por la Coslada iluminada",
+    "resumen": "Marcha familiar en bici por las luces de Navidad con chocolatada al final. Gratis.",
+    "descripcion": "Coslada en Bici organiza un paseo tranquilo en familia por las calles iluminadas, desde el Recinto Ferial hasta la explanada del C.C. Margarita Nelken, donde espera una chocolatada. Perfecto para peques que ya pedalean con soltura: llevad casco y luces. Consultad si hace falta inscripción previa.",
+    "categorias": [
+      "deporte",
+      "navidad"
+    ],
+    "inicio": "2026-12-19",
+    "fin": "2026-12-19",
+    "horario": "18:00",
+    "lugar": "Salida: Recinto Ferial de Coslada → C.C. Margarita Nelken",
+    "municipio": "Coslada",
+    "zona": "corredor",
+    "precio": "Gratis",
+    "gratis": true,
+    "interior": false,
+    "url": "https://coslada.es/cultura-y-fiestas/wp-content/uploads/sites/7/2025/01/COSLADA-NAVIDAD-2026-2610PP004.v6.pdf",
+    "anadido": "2026-12-17"
+  },
+  {
+    "id": "casa-papa-noel-coslada-2026-12-19",
+    "titulo": "Casa de Papá Noel, juegos e hinchables en la Plaza Mayor de Coslada",
+    "resumen": "Finde navideño gratis: Casa de Papá Noel, juegos tradicionales, pasacalles e hinchables.",
+    "descripcion": "La Plaza Mayor de Coslada acoge la Casa de Papá Noel por la mañana (11:00–15:00) con juegos tradicionales y pasacalles, e hinchables por la tarde (17:00–19:00; el domingo también por la mañana). Gratis y junto a la pista de hielo municipal.",
+    "categorias": [
+      "navidad",
+      "feria"
+    ],
+    "inicio": "2026-12-19",
+    "fin": "2026-12-20",
+    "horario": "11:00–15:00 y 17:00–19:00",
+    "lugar": "Plaza Mayor",
+    "municipio": "Coslada",
+    "zona": "corredor",
+    "precio": "Gratis",
+    "gratis": true,
+    "interior": false,
+    "url": "https://coslada.es/cultura-y-fiestas/wp-content/uploads/sites/7/2025/01/COSLADA-NAVIDAD-2026-2610PP004.v6.pdf",
+    "anadido": "2026-12-17"
+  },
+  {
+    "id": "casa-navidad-alcala-fia-2026",
+    "titulo": "Casa de la Navidad de Alcalá (Centro FIA)",
+    "resumen": "Nuevo espacio municipal con talleres, magia y espectáculos navideños para familias.",
+    "descripcion": "Alcalá estrena la Casa de la Navidad, un espacio con talleres, magia y espectáculos para público infantil y familiar. Abre el martes 22 por la tarde y después de 11:00 a 14:00 y de 18:00 a 20:00 (cerrado el 24). Buen plan para los primeros días de vacaciones; consultad la programación diaria.",
+    "categorias": [
+      "navidad",
+      "taller",
+      "magia"
+    ],
+    "inicio": "2026-12-22",
+    "fin": "2027-01-04",
+    "horario": "22 dic por la tarde; desde el 23: 11:00–14:00 y 18:00–20:00 (cerrado 24, 25, 31 dic y 1 ene)",
+    "lugar": "Centro FIA (c/ Paula Montal, junto a Alcalá Magna)",
+    "municipio": "Alcalá de Henares",
+    "zona": "corredor",
+    "precio": "Consultar programa",
+    "gratis": false,
+    "interior": true,
+    "url": "https://fiestasytradiciones.ayto-alcaladehenares.es/wp-content/uploads/2026/11/PROGRAMA-NAVIDAD-2026.pdf",
+    "anadido": "2026-12-17"
+  },
+  {
+    "id": "traje-nuevo-emperador-titeres-retiro-2026-12-19",
+    "titulo": "«El traje nuevo del emperador» en el Teatro de Títeres del Retiro",
+    "resumen": "Títeres gratis en el Retiro. Las entradas se descargan el viernes 18 a las 10:00.",
+    "descripcion": "Zaguán Teatro adapta con títeres el cuento de Andersen del emperador vanidoso y su traje invisible. Un clásico gratuito al aire libre que se combina con un paseo por el parque. Hay que descargar la entrada en la web del teatro (desde el viernes 18 a las 10:00) y no se puede entrar con la función empezada.",
+    "categorias": [
+      "teatro"
+    ],
+    "inicio": "2026-12-19",
+    "fin": "2026-12-20",
+    "horario": "12:30",
+    "lugar": "Teatro de Títeres de El Retiro (Parque del Retiro)",
+    "municipio": "Madrid",
+    "zona": "madrid",
+    "precio": "Gratis (con entrada descargable)",
+    "gratis": true,
+    "interior": false,
+    "edad": "A partir de 4 años",
+    "inscripcion": {
+      "necesaria": true,
+      "url": "https://teatrotiteresretiro.es/",
+      "abre": "2026-12-18",
+      "nota": "Descarga de entradas desde las 10:00"
+    },
+    "url": "https://teatrotiteresretiro.es/evento/el-traje-nuevo-del-emperador/2026-12-20/",
+    "anadido": "2026-12-17"
+  },
+  {
+    "id": "navidad-de-encuentro-matadero-2026",
+    "titulo": "«Madrid, Navidad de Encuentro» en Matadero: autómatas y juegos de Guixot de 8",
+    "resumen": "Teatro de autómatas y esculturas-juego gratis en la plaza de Matadero, junto a la pista de hielo.",
+    "descripcion": "La plaza de Matadero se llena de propuestas gratuitas: un Teatro de Autómatas tipo barraca de feria y las esculturas-juego de Guixot de 8, versiones jugables de obras de Calder, Miró o Picasso. A los 8 años lo disfrutan tocando y probando todo. Acceso libre hasta completar aforo; sigue abierto hasta el 4 de enero (cerrado 21, 24, 25 y 31 dic y 1 ene).",
+    "categorias": [
+      "navidad",
+      "feria"
+    ],
+    "inicio": "2026-12-19",
+    "fin": "2026-12-20",
+    "horario": "12:00–14:00 y 16:00–20:00",
+    "lugar": "Matadero Madrid (paseo de la Chopera, 14)",
+    "municipio": "Madrid",
+    "zona": "madrid",
+    "precio": "Gratis",
+    "gratis": true,
+    "interior": false,
+    "edad": "Todos los públicos",
+    "url": "https://www.navidadmadrid.com/evento/madrid-navidad-de-encuentro",
+    "anadido": "2026-12-17"
+  },
+  {
+    "id": "polaris-planetario-madrid-2026-12-19",
+    "titulo": "«Polaris» en el Planetario de Madrid",
+    "resumen": "Sesión infantil en la cúpula sobre el misterio de la noche polar. Bajo techo y recomendada desde 8 años.",
+    "descripcion": "Proyección en la cúpula del Planetario que sigue al submarino espacial Polaris para explicar la noche polar y el cielo de forma sencilla. Recomendada a partir de 8 años: justo su edad. Dura unos 30 minutos y se puede completar con las exposiciones del Planetario. Entradas en taquilla o web.",
+    "categorias": [
+      "ciencia"
+    ],
+    "inicio": "2026-12-19",
+    "fin": "2026-12-19",
+    "horario": "12:00",
+    "lugar": "Planetario de Madrid (Parque Tierno Galván, avda. del Planetario, 16)",
+    "municipio": "Madrid",
+    "zona": "madrid",
+    "precio": "Entrada reducida infantil (consultar tarifa)",
+    "gratis": false,
+    "interior": true,
+    "edad": "Recomendado a partir de 8 años",
+    "url": "https://planetmad.es/events/event/on/2026/12/19",
+    "anadido": "2026-12-17"
+  },
+  {
+    "id": "sheila-blanco-balcon-teatro-espanol-2026-12-19",
+    "titulo": "Villancicos desde el balcón del Teatro Español: Sheila Blanco y Gospel Factory",
+    "resumen": "Conciertos navideños gratis desde el balcón del Teatro Español, en la plaza de Santa Ana.",
+    "descripcion": "El sábado 19 Sheila Blanco canta villancicos en español e inglés desde el balcón del Teatro Español, y el domingo 20 es el turno de Gospel Factory. Gratis, cortos y en plena calle: perfecto para combinar con las luces del centro.",
+    "categorias": [
+      "musica",
+      "navidad"
+    ],
+    "inicio": "2026-12-19",
+    "fin": "2026-12-20",
+    "horario": "17:00",
+    "lugar": "Balcón del Teatro Español (plaza de Santa Ana)",
+    "municipio": "Madrid",
+    "zona": "madrid",
+    "precio": "Gratis",
+    "gratis": true,
+    "interior": false,
+    "edad": "Todos los públicos",
+    "url": "https://diario.madrid.es/blog/2026/12/17/conciertos-navidad-madrid-2026/",
+    "anadido": "2026-12-17"
+  },
+  {
+    "id": "pista-hielo-vallecas-2026",
+    "titulo": "Pista de hielo gratuita de Puente de Vallecas",
+    "resumen": "Patinaje sobre hielo gratis en Entrevías (guantes obligatorios).",
+    "descripcion": "Pista de hielo municipal y gratuita junto a la estación de Asamblea de Madrid-Entrevías, con caseta de lectura al lado. Un plan deportivo sin gastar nada; los guantes son obligatorios. Los fines de semana está abierta al público todo el día; sigue hasta el 6 de enero.",
+    "categorias": [
+      "deporte",
+      "navidad"
+    ],
+    "inicio": "2026-12-19",
+    "fin": "2026-12-20",
+    "horario": "10:00–14:00 y 16:00–22:00",
+    "lugar": "Avda. de Entrevías (frente a Cercanías Asamblea de Madrid-Entrevías)",
+    "municipio": "Madrid",
+    "zona": "madrid",
+    "precio": "Gratis",
+    "gratis": true,
+    "interior": false,
+    "url": "https://diario.madrid.es/blog/2026/12/04/pistas-hielo-madrid-navidad-2026/",
+    "anadido": "2026-12-17"
   }
 ]
